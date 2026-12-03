@@ -42,6 +42,7 @@ function processVerification(reportNumber) {
   const modalbdae = document.getElementById("modalbdae");
   const modalopl = document.getElementById("modalopl");
   const modalcat = document.getElementById("modalcat");
+  const modalemrld = document.getElementById("modalemrld");
 
   // Define the range of codes and associated data
   // const seriesStart = 6501008000;
@@ -518,6 +519,13 @@ function processVerification(reportNumber) {
     document.getElementById("weight4").textContent = "50.02ct";
     document.getElementById("Shape4").textContent = "Round Brilliant";
     modal4.style.display = "flex";
+  }
+  else if (reportNumber == 1175539871) {
+    document.getElementById("reportNoemrld").textContent = reportNumber;
+    document.getElementById("measurementsemrld").textContent = "N/A";
+    document.getElementById("weightemrld").textContent = "3.15 ct";
+    document.getElementById("Shapeemrld").textContent = "Oval Mixed";
+    modalemrld.style.display = "flex";
   }
 
   else if (reportNumber == 1699) {
