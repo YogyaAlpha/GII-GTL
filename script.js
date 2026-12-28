@@ -815,7 +815,7 @@ function processVerification(reportNumber) {
     else if (reportNumber == 88763) {
     document.getElementById("reportNorc").textContent = reportNumber;
     document.getElementById("measurementsrc").textContent = "N/A";
-    document.getElementById("weightrc").textContent = "8.25 ratti";
+    document.getElementById("weightrc").textContent = "7.25 ratti";
     document.getElementById("Shaperc").textContent = "Triangular";
     modalrc.style.display = "flex";
   }
