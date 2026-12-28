@@ -729,6 +729,14 @@ function processVerification(reportNumber) {
     modalbs.style.display = "flex";
   }
 
+      else if (reportNumber == 99880764) {
+    document.getElementById("reportNobs").textContent = reportNumber;
+    document.getElementById("measurementsbs").textContent = "N/A";
+    document.getElementById("weightbs").textContent = "5.90 ratti";
+    document.getElementById("Shapebs").textContent = "Cushion Mixed";
+    modalbs.style.display = "flex";
+  }
+
 
   else if (reportNumber == 98007720) {
     document.getElementById("reportNobs").textContent = reportNumber;
