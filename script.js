@@ -811,6 +811,14 @@ function processVerification(reportNumber) {
     document.getElementById("Shaperc").textContent = "Triangular Cabochon";
     modalrc.style.display = "flex";
   }
+
+    else if (reportNumber == 88763) {
+    document.getElementById("reportNorc").textContent = reportNumber;
+    document.getElementById("measurementsrc").textContent = "N/A";
+    document.getElementById("weightrc").textContent = "8.35 ratti";
+    document.getElementById("Shaperc").textContent = "Triangular";
+    modalrc.style.display = "flex";
+  }
     
   else if (reportNumber == 8835) {
     document.getElementById("reportNorc").textContent = reportNumber;
