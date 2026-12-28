@@ -532,7 +532,7 @@ function processVerification(reportNumber) {
     document.getElementById("reportNoemrld").textContent = reportNumber;
     document.getElementById("measurementsemrld").textContent = "N/A";
     document.getElementById("weightemrld").textContent = "7.44 ratti ";
-    document.getElementById("Shapeemrld").textContent = "Octagon Step Cut Mixed";
+    document.getElementById("Shapeemrld").textContent = "Octagon Step Cut";
     modalemrld.style.display = "flex";
   }
 
