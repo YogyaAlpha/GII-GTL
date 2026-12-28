@@ -528,6 +528,14 @@ function processVerification(reportNumber) {
     modalemrld.style.display = "flex";
   }
 
+      else if (reportNumber == 5535544) {
+    document.getElementById("reportNoemrld").textContent = reportNumber;
+    document.getElementById("measurementsemrld").textContent = "N/A";
+    document.getElementById("weightemrld").textContent = "7.44 ratti ";
+    document.getElementById("Shapeemrld").textContent = "Octagon Step Cut Mixed";
+    modalemrld.style.display = "flex";
+  }
+
   else if (reportNumber == 1699) {
     document.getElementById("reportNo4").textContent = reportNumber;
     document.getElementById("measurements4").textContent = "~ 5.00 mm";
